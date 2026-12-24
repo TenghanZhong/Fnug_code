@@ -3,6 +3,8 @@
 This repository contains the public code and derived outputs for
 **"FNUG: Factor-Neutral Update Gating for Anchored Option Hedging"**.
 
+**Paper:** [ACM Digital Library](https://doi.org/10.1145/3858063.3858697) · [arXiv:2612.30542](https://arxiv.org/abs/2612.30542)
+
 The released main specification is the budgeted FNUG policy selected under a
 validation excess-CVaR95 budget of 0.008. It uses a latent quote-set state,
 an always-active LSDeltaVega anchor, residual scale 0.10, trust gate
@@ -102,3 +104,7 @@ On Windows PowerShell:
 ```powershell
 $env:FNUG_DATA_DIR="<path-to-raw-option-data>"
 ```
+
+## License
+
+The original software and accompanying software documentation are licensed under the [MIT License](LICENSE). The license does not grant rights to third-party data, dependencies, paper content, or other materials subject to separate terms. Data access and redistribution remain subject to the applicable source licenses.
