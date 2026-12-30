@@ -1,9 +1,15 @@
 # FNUG
 
-This repository contains the public code and derived outputs for
-**"FNUG: Factor-Neutral Update Gating for Anchored Option Hedging"**.
+**Factor-Neutral Update Gating for Anchored Option Hedging**<br>
+[ACM ICAIF 2026](https://doi.org/10.1145/3858063.3858697) · [arXiv](https://arxiv.org/abs/2612.30542) · [Baselines](results/analysis/e1008_final_main_cell_metrics.csv) · [Figures](#reproduce-figures)
 
-**Paper:** [ACM Digital Library](https://doi.org/10.1145/3858063.3858697) · [arXiv:2612.30542](https://arxiv.org/abs/2612.30542)
+FNUG uses option quotes to adjust a classical hedge while keeping delta and vega nearly unchanged.
+
+[![Left, an illustration of position changes that preserve delta and vega. Right, each pair compares normalized losses over the same five trading days, labeled by start date. The second panel compares each strategy’s own worst 5%.](docs/assets/fnug-overview.gif)](docs/assets/fnug-overview.gif)
+
+In the primary SPX test, FNUG lost less than LSDeltaVega in all seven of their shared worst periods. FNUG’s CVaR₉₅ was 0.0945 (**16.9% lower than LSDeltaVega**). The gap to IVGrid-HedgeSet was [not statistically significant](results/analysis/e1008_primary_moving_block_bootstrap.csv).
+
+## Model and data
 
 The released main specification is the budgeted FNUG policy selected under a
 validation excess-CVaR95 budget of 0.008. It uses a latent quote-set state,
